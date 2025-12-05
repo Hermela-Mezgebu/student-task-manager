@@ -1,7 +1,7 @@
 import React, { Suspense, lazy } from "react";
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import { TaskProvider } from "./components/TaskContext";
-import "./App.css";
+import "./index.css";
 
 const TaskList = lazy(() => import("./components/TaskList"));
 const AddTaskForm = lazy(() => import("./components/AddTaskForm"));
